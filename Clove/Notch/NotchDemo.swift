@@ -214,7 +214,7 @@ struct NotchDemo: View {
     /// The island's tab strip: a title to the left of the notch, tab dots to its right.
     private func strip(title: String) -> some View {
         HStack(spacing: 0) {
-            Text(LocalizedStringKey(title)) // "Now" and "Skills", the tab names.
+            Text(LocalizedStringKey(title))
                 .font(.system(size: 9, weight: .semibold))
                 .foregroundStyle(.secondary)
                 .padding(.leading, 6)

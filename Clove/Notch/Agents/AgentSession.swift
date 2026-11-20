@@ -51,7 +51,7 @@ struct AgentSession: Identifiable, Equatable, Sendable {
             case "Hand off": String(localized: "Hand off")
             case "Update the plan": String(localized: "Update the plan")
             case "Tool": String(localized: "Tool")
-            default: verb // A tool's own name, as the agent reported it.
+            default: verb
             }
             return [word, target].compactMap(\.self).joined(separator: " ")
         }
