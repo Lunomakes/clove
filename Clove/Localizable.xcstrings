@@ -177,6 +177,28 @@
         }
       }
     },
+    "%@ Settings" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Settings"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 设置"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 設定"
+          }
+        }
+      }
+    },
     "%@ Your apps are using %@ of the processor and %@ of memory." : {
       "localizations" : {
         "en" : {
@@ -2367,6 +2389,28 @@
         }
       }
     },
+    "%lld pinned" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pinned"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定 %lld 项"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定 %lld 項"
+          }
+        }
+      }
+    },
     "%lld processes" : {
       "localizations" : {
         "en" : {
@@ -3151,6 +3195,28 @@
         }
       }
     },
+    "4 pinned" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4 pinned"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定 4 项"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定 4 項"
+          }
+        }
+      }
+    },
     "6 Months" : {
       "localizations" : {
         "en" : {
@@ -3323,6 +3389,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更通透的瀏海"
+          }
+        }
+      }
+    },
+    "A Gradient icon that follows your Mac's look, or a Flat one, in Settings › General › App Icon." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Gradient icon that follows your Mac's look, or a Flat one, in Settings › General › App Icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可在“设置 › 通用 › 应用图标”中选择跟随 Mac 外观的“渐变”图标，或“扁平”图标。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可在「設定 › 一般 › App 圖示」中選擇跟隨 Mac 外觀的「漸層」圖示，或「扁平」圖示。"
+          }
+        }
+      }
+    },
+    "A New Icon" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A New Icon"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全新图标"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全新圖示"
           }
         }
       }
@@ -4779,6 +4889,28 @@
         }
       }
     },
+    "Already pinned" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already pinned"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已经固定过了"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已經固定過了"
+          }
+        }
+      }
+    },
     "Already set up" : {
       "localizations" : {
         "en" : {
@@ -5087,6 +5219,28 @@
         }
       }
     },
+    "App Icon" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Icon"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用图标"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App 圖示"
+          }
+        }
+      }
+    },
     "App Ports" : {
       "localizations" : {
         "en" : {
@@ -5175,6 +5329,28 @@
         }
       }
     },
+    "Apps of ours move into Clove's island when both are installed, so the notch is one island instead of two taking turns. Drag files onto the notch to pin them in Shotput." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps of ours move into Clove's island when both are installed, so the notch is one island instead of two taking turns. Drag files onto the notch to pin them in Shotput."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同时安装时，我们的其他应用会并入 Clove 的灵动岛，刘海中只有一个岛，不必两个轮流出现。把文件拖到刘海上即可固定到 Shotput。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同時安裝時，我們的其他 App 會併入 Clove 的動態島，瀏海中只有一個島，不必兩個輪流出現。把檔案拖到瀏海上即可固定到 Shotput。"
+          }
+        }
+      }
+    },
     "Apps rebuild these when they need them again." : {
       "localizations" : {
         "en" : {
@@ -5259,6 +5435,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "用它們安裝的應用程式會繼續正常運作。如需重新安裝，要再下載一次。"
+          }
+        }
+      }
+    },
+    "Area" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Area"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "区域"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "區域"
           }
         }
       }
@@ -8849,6 +9047,28 @@
         }
       }
     },
+    "Couldn't pin that" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't pin that"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法固定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法固定"
+          }
+        }
+      }
+    },
     "Couldn't put the skills back" : {
       "localizations" : {
         "en" : {
@@ -10389,6 +10609,28 @@
         }
       }
     },
+    "Drag files onto the notch to pin them here.\nPinned captures show up too." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag files onto the notch to pin them here.\nPinned captures show up too."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把文件拖到刘海上即可固定在这里。\n固定的截图也会显示。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把檔案拖到瀏海上即可固定在這裡。\n固定的截圖也會顯示。"
+          }
+        }
+      }
+    },
     "Drag to move the panel" : {
       "localizations" : {
         "en" : {
@@ -10477,6 +10719,28 @@
         }
       }
     },
+    "Drop to pin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drop to pin"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "松开以固定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放開以固定"
+          }
+        }
+      }
+    },
     "Dynamic Island" : {
       "localizations" : {
         "en" : {
@@ -10539,6 +10803,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每行會改為查詢鑰匙圈。舊配置檔案的副本會移到垃圾桶，新終端視窗會使用修改後的配置。"
+          }
+        }
+      }
+    },
+    "Earlier tabs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earlier tabs"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前面的标签页"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前面的標籤頁"
           }
         }
       }
@@ -10671,6 +10957,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在 Clove 中編輯 (⌘E)"
+          }
+        }
+      }
+    },
+    "Edit in Shotput" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit in Shotput"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Shotput 中编辑"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Shotput 中編輯"
           }
         }
       }
@@ -11203,6 +11511,28 @@
         }
       }
     },
+    "Extensions" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extensions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扩展"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "延伸功能"
+          }
+        }
+      }
+    },
     "Extra tools your agents can call" : {
       "localizations" : {
         "en" : {
@@ -11445,6 +11775,28 @@
         }
       }
     },
+    "Flat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flat"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扁平"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扁平"
+          }
+        }
+      }
+    },
     "Focused agents the main agent can hand a task to, like a code reviewer or a test writer. Claude Code reads them from ~/.claude/agents." : {
       "localizations" : {
         "en" : {
@@ -11573,6 +11925,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檔案夾"
+          }
+        }
+      }
+    },
+    "Follow on X" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Follow on X"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 X 上关注"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 X 上追蹤"
           }
         }
       }
@@ -11907,6 +12281,50 @@
         }
       }
     },
+    "Get %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "获取 %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取得 %@"
+          }
+        }
+      }
+    },
+    "Get Shotput" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get Shotput"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "获取 Shotput"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取得 Shotput"
+          }
+        }
+      }
+    },
     "Get Started" : {
       "localizations" : {
         "en" : {
@@ -12057,6 +12475,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全域性快速鍵"
+          }
+        }
+      }
+    },
+    "Gradient" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gradient"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "渐变"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漸層"
           }
         }
       }
@@ -13293,6 +13733,28 @@
         }
       }
     },
+    "Install it any time and its tab turns up on its own." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Install it any time and its tab turns up on its own."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "随时安装，它的标签页会自动出现。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隨時安裝，它的標籤頁會自動出現。"
+          }
+        }
+      }
+    },
     "Install updates automatically" : {
       "localizations" : {
         "en" : {
@@ -13443,6 +13905,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "兩個月未改動的專案中已安裝的軟體包。"
+          }
+        }
+      }
+    },
+    "Installed. Its tab sits after Clove's own." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installed. Its tab sits after Clove's own."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安装。它的标签页排在 Clove 自己的标签页之后。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安裝。它的標籤頁排在 Clove 自己的標籤頁之後。"
           }
         }
       }
@@ -15225,6 +15709,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更多操作"
+          }
+        }
+      }
+    },
+    "More tabs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More tabs"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多标签页"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多標籤頁"
           }
         }
       }
@@ -19453,6 +19959,50 @@
         }
       }
     },
+    "Pin %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pin %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定“%@”"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定「%@」"
+          }
+        }
+      }
+    },
+    "Pin %lld items" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pin %lld items"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定 %lld 项"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定 %lld 項"
+          }
+        }
+      }
+    },
     "Pin Groups" : {
       "localizations" : {
         "en" : {
@@ -19519,6 +20069,28 @@
         }
       }
     },
+    "Pin this capture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pin this capture"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定这张截图"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定這張截圖"
+          }
+        }
+      }
+    },
     "Pin to Panel" : {
       "localizations" : {
         "en" : {
@@ -19563,6 +20135,50 @@
         }
       }
     },
+    "Pinned" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pinned"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定"
+          }
+        }
+      }
+    },
+    "Pinned %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pinned %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定 %lld 项"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定 %lld 項"
+          }
+        }
+      }
+    },
     "Pinned beside your editor." : {
       "localizations" : {
         "en" : {
@@ -19581,6 +20197,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "固定在編輯器旁。"
+          }
+        }
+      }
+    },
+    "Pinned to Shotput" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pinned to Shotput"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定到 Shotput"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已固定到 Shotput"
           }
         }
       }
@@ -20839,6 +21477,28 @@
         }
       }
     },
+    "Remove All" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove All"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部移除"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部移除"
+          }
+        }
+      }
+    },
     "Remove Worktree" : {
       "localizations" : {
         "en" : {
@@ -21763,6 +22423,28 @@
         }
       }
     },
+    "Room for More Tabs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Room for More Tabs"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容纳更多标签页"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容納更多標籤頁"
+          }
+        }
+      }
+    },
     "Rule" : {
       "localizations" : {
         "en" : {
@@ -22419,6 +23101,94 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有瀏海的螢幕會在選單列中顯示"
+          }
+        }
+      }
+    },
+    "Screenshot" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screenshot"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截图"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截圖"
+          }
+        }
+      }
+    },
+    "Screenshot · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screenshot · %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截图 · %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截圖 · %@"
+          }
+        }
+      }
+    },
+    "Screenshots and pins, in a tab here once it's installed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screenshots and pins, in a tab here once it's installed"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截图和固定项，安装后会以标签页出现在这里"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截圖和固定項目，安裝後會以標籤頁出現在這裡"
+          }
+        }
+      }
+    },
+    "Screenshots to mark up, pin, and hand to your agent." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screenshots to mark up, pin, and hand to your agent."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截图后标注、固定，再交给你的代理。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "截圖後標註、固定，再交給你的代理。"
           }
         }
       }
@@ -23365,6 +24135,160 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "快速鍵"
+          }
+        }
+      }
+    },
+    "Shotput" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput"
+          }
+        }
+      }
+    },
+    "Shotput in the notch, and a new icon." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput in the notch, and a new icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 进驻刘海，还有全新图标。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 進駐瀏海，還有全新圖示。"
+          }
+        }
+      }
+    },
+    "Shotput is our screenshot app. With both installed, it moves into Clove's panel as a tab: capture from there, see what you've pinned, and drag files onto the notch to keep them close." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput is our screenshot app. With both installed, it moves into Clove's panel as a tab: capture from there, see what you've pinned, and drag files onto the notch to keep them close."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 是我们的截图应用。同时安装后，它会以标签页的形式并入 Clove 的面板：可以在那里截图、查看已固定的内容，还能把文件拖到刘海上随手取用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 是我們的截圖 App。同時安裝後，它會以標籤頁的形式併入 Clove 的面板：可以在那裡截圖、查看已固定的內容，還能把檔案拖到瀏海上隨手取用。"
+          }
+        }
+      }
+    },
+    "Shotput is our screenshot app. With both installed, it moves into the notch as a tab: capture from there, see what you've pinned, and drag files onto the notch to keep them close." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput is our screenshot app. With both installed, it moves into the notch as a tab: capture from there, see what you've pinned, and drag files onto the notch to keep them close."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 是我们的截图应用。同时安装后，它会以标签页的形式并入刘海：可以在那里截图、查看已固定的内容，还能把文件拖到刘海上随手取用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 是我們的截圖 App。同時安裝後，它會以標籤頁的形式併入瀏海：可以在那裡截圖、查看已固定的內容，還能把檔案拖到瀏海上隨手取用。"
+          }
+        }
+      }
+    },
+    "Shotput tab" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput tab"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 标签页"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput 標籤頁"
+          }
+        }
+      }
+    },
+    "Shotput, Built In" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput, Built In"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内置 Shotput"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內建 Shotput"
+          }
+        }
+      }
+    },
+    "Shotput, built in" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shotput, built in"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内置 Shotput"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內建 Shotput"
           }
         }
       }
@@ -25346,6 +26270,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "測試瀏覽器"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字"
           }
         }
       }
@@ -27902,6 +28848,28 @@
         }
       }
     },
+    "What's New in Clove 4.0" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What's New in Clove 4.0"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clove 4.0 新功能"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clove 4.0 新功能"
+          }
+        }
+      }
+    },
     "What's filling this Mac, and what's safe to clear." : {
       "localizations" : {
         "en" : {
@@ -28078,6 +29046,28 @@
         }
       }
     },
+    "When the tabs don't all fit, the next one peeks in under a chevron. Swipe or click to move along." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When the tabs don't all fit, the next one peeks in under a chevron. Swipe or click to move along."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "标签页放不下时，下一个会在箭头下露出一角。轻扫或点按即可切换。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標籤頁放不下時，下一個會在箭頭下露出一角。滑動或按一下即可切換。"
+          }
+        }
+      }
+    },
     "When you or an agent check out a branch in a folder of its own with git worktree, it shows up here as a lane beside its main branch." : {
       "localizations" : {
         "en" : {
@@ -28206,6 +29196,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "將被移除"
+          }
+        }
+      }
+    },
+    "Window" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "窗口"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視窗"
+          }
+        }
+      }
+    },
+    "With Shotput installed, your pins and captures live in a tab of the notch. Turn it on in Settings › General › Extensions." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With Shotput installed, your pins and captures live in a tab of the notch. Turn it on in Settings › General › Extensions."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安装 Shotput 后，你的固定项和截图会出现在刘海的一个标签页中。可在“设置 › 通用 › 扩展”中开启。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安裝 Shotput 後，你的固定項目和截圖會出現在瀏海的一個標籤頁中。可在「設定 › 一般 › 延伸功能」中開啟。"
           }
         }
       }
@@ -28580,6 +29614,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Xcode 會重新生成。每個專案的下次建置會更久。"
+          }
+        }
+      }
+    },
+    "You can change this any time in Settings, General." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can change this any time in Settings, General."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你可以随时在“设置”的“通用”中更改。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你可以隨時在「設定」的「一般」中更改。"
           }
         }
       }
@@ -29222,6 +30278,50 @@
         }
       }
     },
+    "Your pins and captures in a tab after Clove's own" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your pins and captures in a tab after Clove's own"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的固定项和截图，排在 Clove 自己的标签页之后"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的固定項目和截圖，排在 Clove 自己的標籤頁之後"
+          }
+        }
+      }
+    },
+    "Your pins, and a capture a click away" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your pins, and a capture a click away"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的固定项，一点即可截图"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的固定項目，按一下即可截圖"
+          }
+        }
+      }
+    },
     "Your servers and containers, one glance from the menu bar." : {
       "localizations" : {
         "en" : {
@@ -29262,6 +30362,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "另外 %lld 個"
+          }
+        }
+      }
+    },
+    "by @kshvbgde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "by @kshvbgde"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作者 @kshvbgde"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作者 @kshvbgde"
           }
         }
       }
