@@ -3921,94 +3921,6 @@
         }
       }
     },
-    "Activate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activate"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "激活"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "啟用"
-          }
-        }
-      }
-    },
-    "Active" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Active"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已激活"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已啟用"
-          }
-        }
-      }
-    },
-    "Active on this Mac" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Active on this Mac"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已在这台 Mac 上激活"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已在這台 Mac 上啟用"
-          }
-        }
-      }
-    },
-    "Active on this Mac · %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Active on this Mac · %@"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已在这台 Mac 上激活 · %@"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已在這臺 Mac 上啟用 · %@"
-          }
-        }
-      }
-    },
     "Activity" : {
       "localizations" : {
         "en" : {
@@ -5901,28 +5813,6 @@
         }
       }
     },
-    "Buy Clove %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buy Clove %@"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "购买 Clove %@"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "購買 Clove %@"
-          }
-        }
-      }
-    },
     "By Location" : {
       "localizations" : {
         "en" : {
@@ -7265,24 +7155,24 @@
         }
       }
     },
-    "Clove is open source. Build it yourself for free." : {
+    "Clove is free." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Clove is open source. Build it yourself for free."
+            "value" : "Clove is free."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Clove 是开源的，可以自行免费构建。"
+            "value" : "Clove 现已免费。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Clove 是開源的，可以自行免費構建。"
+            "value" : "Clove 現已免費。"
           }
         }
       }
@@ -7305,28 +7195,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac 啟動時，Clove 隨時可用。"
-          }
-        }
-      }
-    },
-    "Clove is unlocked" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clove is unlocked"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clove 已解锁"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clove 已解鎖"
           }
         }
       }
@@ -9663,72 +9531,6 @@
         }
       }
     },
-    "Deactivate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deactivate"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "停用"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "停用"
-          }
-        }
-      }
-    },
-    "Deactivate Clove on this Mac?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deactivate Clove on this Mac?"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在这台 Mac 上停用 Clove？"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在這臺 Mac 上停用 Clove？"
-          }
-        }
-      }
-    },
-    "Deactivate…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deactivate…"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "停用…"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "停用…"
-          }
-        }
-      }
-    },
     "Debugging files Xcode copied from iPhones and other devices, one set per OS version." : {
       "localizations" : {
         "en" : {
@@ -11093,28 +10895,6 @@
         }
       }
     },
-    "Enter the key from your purchase email. One key unlocks Clove on one Mac." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enter the key from your purchase email. One key unlocks Clove on one Mac."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "输入购买邮件中的密钥。一个密钥可在一台 Mac 上解锁 Clove。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入購買郵件中的金鑰。一個金鑰可在一臺 Mac 上解鎖 Clove。"
-          }
-        }
-      }
-    },
     "Entry “%@”" : {
       "localizations" : {
         "en" : {
@@ -11221,6 +11001,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "所有功能均已解鎖。無需授權金鑰、帳號或購買。"
+          }
+        }
+      }
+    },
+    "Every feature is unlocked. No license key, no purchase, no account." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every feature is unlocked. No license key, no purchase, no account."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所有功能均已解锁。无需许可证密钥、购买或账户。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所有功能皆已解鎖。無需授權金鑰、購買或帳號。"
           }
         }
       }
@@ -14719,50 +14521,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "讓 Clove 將 Skill 貼到你之前使用的應用程式中"
-          }
-        }
-      }
-    },
-    "License" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "License"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "许可证"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "授權"
-          }
-        }
-      }
-    },
-    "License key" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "License key"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "许可证密钥"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "授權金鑰"
           }
         }
       }
@@ -18283,28 +18041,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ 中有 1 項無法移動，可能正在使用。"
-          }
-        }
-      }
-    },
-    "One payment, no subscription." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "One payment, no subscription."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一次付费，无需订阅。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一次付費，無需訂閱。"
           }
         }
       }
@@ -27000,28 +26736,6 @@
         }
       }
     },
-    "This Mac is activated. You can move the key to another Mac from Settings, About." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This Mac is activated. You can move the key to another Mac from Settings, About."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "这台 Mac 已激活。可从“设置”的“关于”中将密钥转移到另一台 Mac。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "這臺 Mac 已啟用。可從「設定」的「關於」中將金鑰轉移到另一臺 Mac。"
-          }
-        }
-      }
-    },
     "This agent already has a different file with this name. Clove leaves it alone." : {
       "localizations" : {
         "en" : {
@@ -27722,28 +27436,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未完成的下載"
-          }
-        }
-      }
-    },
-    "Unlock Clove" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unlock Clove"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "解锁 Clove"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "解鎖 Clove"
           }
         }
       }
@@ -28870,6 +28562,28 @@
         }
       }
     },
+    "What's New in Clove 4.1" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What's New in Clove 4.1"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clove 4.1 新功能"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clove 4.1 新功能"
+          }
+        }
+      }
+    },
     "What's filling this Mac, and what's safe to clear." : {
       "localizations" : {
         "en" : {
@@ -29530,28 +29244,6 @@
         }
       }
     },
-    "XXXX-XXXX-XXXX-XXXX" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "XXXX-XXXX-XXXX-XXXX"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "XXXX-XXXX-XXXX-XXXX"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "XXXX-XXXX-XXXX-XXXX"
-          }
-        }
-      }
-    },
     "Xcode 180% · Simulator 64%" : {
       "localizations" : {
         "en" : {
@@ -30208,28 +29900,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "群組儲存在本機"
-          }
-        }
-      }
-    },
-    "Your key becomes free to use on another Mac, and Clove locks here until you enter it again." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your key becomes free to use on another Mac, and Clove locks here until you enter it again."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "密钥可用于另一台 Mac，这台 Mac 上的 Clove 将锁定，直到再次输入密钥。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "金鑰可用於另一臺 Mac，這臺 Mac 上的 Clove 將鎖定，直到再次輸入金鑰。"
           }
         }
       }

@@ -12,7 +12,7 @@ Skill、指令文件、规则、命令、子代理、MCP 服务器、Hook、权�
 
 [**下载 Mac 版**](https://github.com/Lunomakes/clove/releases/latest) · [上游项目](https://github.com/keshav-exe/clove) · [官网](https://clove.kshv.me)
 
-开源 · MIT · 简体／繁体中文 · 自动更新 · macOS 26
+开源 · MIT · 免费 · 简体／繁体中文 · 自动更新 · macOS 26
 
 <img src="../docs/screenshots/framed/home.png" alt="Clove 首页：需要留意的事项，以及 Skill、运行中的代理、清理和上下文卡片" />
 
@@ -107,7 +107,7 @@ Docker 容器也列在这里，支持 Docker Desktop、OrbStack、Colima 和 Ran
 
 从 [Releases](https://github.com/Lunomakes/clove/releases/latest) 下载 `Clove-<版本>.dmg`，打开后把 Clove 拖到“应用程序”文件夹。之后 Clove 会自动更新。
 
-中文版使用 ad-hoc 签名，没有经过 Apple 公证。第一次打开如果被拦下，到“系统设置 → 隐私与安全性”点按“仍要打开”。中文版不需要许可证密钥。
+中文版使用 ad-hoc 签名，没有经过 Apple 公证。第一次打开如果被拦下，到“系统设置 → 隐私与安全性”点按“仍要打开”。Clove 免费，不需要许可证密钥，也不需要账户。
 
 在 App 内可以于“设置 → 通用”中切换简体中文、繁体中文或英文。
 
@@ -125,7 +125,7 @@ open Clove.xcodeproj
 xcodebuild -scheme Clove -configuration Release -destination 'platform=macOS' build
 ```
 
-需要 Xcode 26 和 macOS 26 SDK。从源码构建会跳过许可证检查，可以免费使用。
+需要 Xcode 26 和 macOS 26 SDK。
 
 同步上游、翻译和发布中文版的流程见 [docs/fork-maintenance.md](../docs/fork-maintenance.md)。
 
@@ -145,4 +145,4 @@ Clove 与 [skills CLI](https://github.com/vercel-labs/skills) 共用 `~/.agents/
 
 ## 许可证
 
-源码采用 [MIT](../LICENSE) 许可证：可以阅读、构建和 fork。Clove 由 [Keshav](https://github.com/keshav-exe) 开发；如果你喜欢它，可以在 [clove.kshv.me](https://clove.kshv.me) 购买官方签名版支持作者。
+源码采用 [MIT](../LICENSE) 许可证：可以阅读、构建和 fork。Clove 由 [Keshav](https://github.com/keshav-exe) 开发。
