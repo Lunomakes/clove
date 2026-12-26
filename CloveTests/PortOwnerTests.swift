@@ -115,6 +115,25 @@ struct UsageLimitsTests {
         #expect(limits?.windows.last?.usedPercent == 42.5)
     }
 
+    @Test func readsLatestCompleteLimitsAcrossLogBlocks() throws {
+        let file = URL.temporaryDirectory.appending(path: UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: file) }
+        let old = #"{"payload":{"rate_limits":{"primary":{"used_percent":7}}}}"#
+        let recent = #"{"payload":{"rate_limits":{"primary":{"used_percent":42}}}}"#
+        let large = String(repeating: "界", count: 50_000)
+        let incomplete = #"{"payload":{"rate_limits":{"#
+        for tail in ["", "\n", "\n" + incomplete, "\n" + large + "\n", "\n" + String(repeating: "x", count: 65_520)] {
+            try Data((old + "\n" + recent + tail).utf8).write(to: file)
+            let result = try CodexLimitsClient.latestLimits(in: file)
+            #expect(result?.windows.first?.usedPercent == 42)
+        }
+        for content in ["", large + "\n", incomplete] {
+            try Data(content.utf8).write(to: file)
+            let result = try CodexLimitsClient.latestLimits(in: file)
+            #expect(result == nil)
+        }
+    }
+
     @Test func aResetWindowInAnOldLogReadsEmpty() {
         let line = #"{"timestamp":"2020-01-01T00:00:00Z","type":"event_msg","payload":{"type":"token_count","rate_limits":{"primary":{"used_percent":80,"window_minutes":300,"resets_in_seconds":60}}}}"#
         let limits = CodexLimitsClient.parseLogLine(Data(line.utf8))
