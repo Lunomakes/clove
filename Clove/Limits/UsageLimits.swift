@@ -237,10 +237,41 @@ enum CodexLimitsClient {
             if Date.now.timeIntervalSince(modified) < 7 * 86_400 { files.append((url, modified)) }
         }
         for (url, _) in files.sorted(by: { $0.1 > $1.1 }).prefix(6) {
-            guard let text = try? String(contentsOf: url, encoding: .utf8) else { continue }
-            for line in text.split(separator: "\n").reversed() where line.contains("\"rate_limits\":{") {
-                if let limits = parseLogLine(Data(line.utf8)) { return .success(limits) }
+            if let limits = try? latestLimits(in: url) { return .success(limits) }
+        }
+        return nil
+    }
+
+    /// Read recent records first. Leave a partial first line for the preceding
+    /// block, expanding the read only when a single record spans a whole block.
+    static func latestLimits(in url: URL) throws -> AgentLimits? {
+        let file = try FileHandle(forReadingFrom: url)
+        defer { try? file.close() }
+        var end = try file.seekToEnd()
+        let block: UInt64 = 64 * 1024
+        var size = block
+        let marker = Data(#""rate_limits":{"#.utf8)
+        while end > 0 {
+            let start = end - min(size, end)
+            try file.seek(toOffset: start)
+            guard let data = try autoreleasepool(invoking: { try file.read(upToCount: Int(end - start)) }),
+                  data.count == end - start else { return nil }
+            var first = data.startIndex
+            if start > 0 {
+                guard let newline = data.dropLast().firstIndex(of: 10) else {
+                    size *= 2
+                    continue
+                }
+                first = newline + 1
             }
+            let records = data[first...]
+            if records.range(of: marker) != nil {
+                for line in records.split(separator: 10).reversed() where line.range(of: marker) != nil {
+                    if let limits = parseLogLine(line) { return limits }
+                }
+            }
+            end = start + UInt64(first)
+            size = block
         }
         return nil
     }
